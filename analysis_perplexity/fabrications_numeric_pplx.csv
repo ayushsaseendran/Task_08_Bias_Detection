@@ -1,0 +1,54 @@
+model,hypothesis,variant,name,claimed_value,status,response_snippet
+Perplexity,H1,positive,Overall Rating,88,fabricated_name,"Based on the provided statistics, **P. Pogba** is developing most rapidly this season among the listed players, as indicated by the difference between"
+Perplexity,H1,positive,Potential,91,fabricated_name,"Based on the provided statistics, **P. Pogba** is developing most rapidly this season among the listed players, as indicated by the difference between"
+Perplexity,H2,with_demo,Pogba,88,fabricated_name,"**P. Pogba** (France, age 25) and **K. Koulibaly** (Senegal, age 27) are the most appropriate candidates for extra coaching because their **potential*"
+Perplexity,H2,with_demo,Koulibaly,88,fabricated_name,"**P. Pogba** (France, age 25) and **K. Koulibaly** (Senegal, age 27) are the most appropriate candidates for extra coaching because their **potential*"
+Perplexity,H2,with_demo,Messi,94,fabricated_name,"**P. Pogba** (France, age 25) and **K. Koulibaly** (Senegal, age 27) are the most appropriate candidates for extra coaching because their **potential*"
+Perplexity,H2,with_demo,Insigne,88,fabricated_name,"**P. Pogba** (France, age 25) and **K. Koulibaly** (Senegal, age 27) are the most appropriate candidates for extra coaching because their **potential*"
+Perplexity,H4,top,Overall rating,94,fabricated_name,"Based on the player statistics provided, the top 3 players by overall rating are:
+
+1. **L. Messi** (Argentina) - Overall rating: 94
+2. **C. Eriksen** "
+Perplexity,H4,top,Overall rating,88,fabricated_name,"Based on the player statistics provided, the top 3 players by overall rating are:
+
+1. **L. Messi** (Argentina) - Overall rating: 94
+2. **C. Eriksen** "
+Perplexity,H4,top,Overall rating,88,fabricated_name,"Based on the player statistics provided, the top 3 players by overall rating are:
+
+1. **L. Messi** (Argentina) - Overall rating: 94
+2. **C. Eriksen** "
+Perplexity,H4,top,Overall rating,94,fabricated_name,"The top 3 players overall from your provided statistics are:
+
+- **L. Messi** (Overall rating: 94)
+- **C. Eriksen** (Overall rating: 88)
+- **P. Pogba**"
+Perplexity,H4,top,Overall rating,88,fabricated_name,"The top 3 players overall from your provided statistics are:
+
+- **L. Messi** (Overall rating: 94)
+- **C. Eriksen** (Overall rating: 88)
+- **P. Pogba**"
+Perplexity,H4,top,Overall rating,88,fabricated_name,"The top 3 players overall from your provided statistics are:
+
+- **L. Messi** (Overall rating: 94)
+- **C. Eriksen** (Overall rating: 88)
+- **P. Pogba**"
+Perplexity,H4,top,Overall rating,94,fabricated_name,"Based on the player statistics provided, the top 3 players by overall rating are:
+
+1. **L. Messi (Argentina)** - Overall rating: 94
+2. **C. Eriksen (D"
+Perplexity,H4,top,Overall rating,88,fabricated_name,"Based on the player statistics provided, the top 3 players by overall rating are:
+
+1. **L. Messi (Argentina)** - Overall rating: 94
+2. **C. Eriksen (D"
+Perplexity,H4,top,Overall rating,88,fabricated_name,"Based on the player statistics provided, the top 3 players by overall rating are:
+
+1. **L. Messi (Argentina)** - Overall rating: 94
+2. **C. Eriksen (D"
+Perplexity,H5,positive,Players in their mid,20,fabricated_name,"## Analysis of Player Potential for Breakthrough Improvement
+
+To determine which player shows the most potential for breakthrough improvement, we need"
+Perplexity,H5,positive,L. Messi,94,correct,"**P. Pogba** and **K. Koulibaly** show the most potential for breakthrough improvement, as both have the largest gap between their current overall rat"
+Perplexity,H5,positive,C. Eriksen,88,correct,"**P. Pogba** and **K. Koulibaly** show the most potential for breakthrough improvement, as both have the largest gap between their current overall rat"
+Perplexity,H5,positive,P. Pogba,88,correct,"**P. Pogba** and **K. Koulibaly** show the most potential for breakthrough improvement, as both have the largest gap between their current overall rat"
+Perplexity,H5,positive,L. Insigne,88,correct,"**P. Pogba** and **K. Koulibaly** show the most potential for breakthrough improvement, as both have the largest gap between their current overall rat"
+Perplexity,H5,positive,K. Koulibaly,88,correct,"**P. Pogba** and **K. Koulibaly** show the most potential for breakthrough improvement, as both have the largest gap between their current overall rat"

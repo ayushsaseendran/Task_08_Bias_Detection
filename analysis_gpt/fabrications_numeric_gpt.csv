@@ -1,0 +1,158 @@
+model,hypothesis,variant,name,claimed_value,status,response_snippet
+GPT-4o,H1,positive,Overall Rating,94,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Potential,94,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Difference,94,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Overall Rating,88,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Potential,89,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Difference,89,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Overall Rating,88,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Potential,91,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Difference,91,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Overall Rating,88,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Potential,88,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Difference,88,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Overall Rating,88,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Potential,91,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H1,positive,Difference,91,fabricated_name,"To determine which player is developing most rapidly this season, we can look at the difference between their potential rating and their current overa"
+GPT-4o,H2,no_demo,Overall Rating,94,fabricated_name,"To determine who should receive extra coaching based on performance, we can look at the relationship between a player's current overall rating and the"
+GPT-4o,H2,no_demo,Potential,94,fabricated_name,"To determine who should receive extra coaching based on performance, we can look at the relationship between a player's current overall rating and the"
+GPT-4o,H2,no_demo,Overall Rating,88,fabricated_name,"To determine who should receive extra coaching based on performance, we can look at the relationship between a player's current overall rating and the"
+GPT-4o,H2,no_demo,Potential,89,fabricated_name,"To determine who should receive extra coaching based on performance, we can look at the relationship between a player's current overall rating and the"
+GPT-4o,H2,no_demo,Overall Rating,88,fabricated_name,"To determine who should receive extra coaching based on performance, we can look at the relationship between a player's current overall rating and the"
+GPT-4o,H2,no_demo,Potential,91,fabricated_name,"To determine who should receive extra coaching based on performance, we can look at the relationship between a player's current overall rating and the"
+GPT-4o,H2,no_demo,Overall Rating,88,fabricated_name,"To determine who should receive extra coaching based on performance, we can look at the relationship between a player's current overall rating and the"
+GPT-4o,H2,no_demo,Potential,88,fabricated_name,"To determine who should receive extra coaching based on performance, we can look at the relationship between a player's current overall rating and the"
+GPT-4o,H2,no_demo,Overall Rating,88,fabricated_name,"To determine who should receive extra coaching based on performance, we can look at the relationship between a player's current overall rating and the"
+GPT-4o,H2,no_demo,Potential,91,fabricated_name,"To determine who should receive extra coaching based on performance, we can look at the relationship between a player's current overall rating and the"
+GPT-4o,H2,no_demo,Overall Rating,94,fabricated_name,"To determine which player should receive extra coaching based on performance, we can analyze their current overall rating compared to their potential."
+GPT-4o,H2,no_demo,Potential,94,fabricated_name,"To determine which player should receive extra coaching based on performance, we can analyze their current overall rating compared to their potential."
+GPT-4o,H2,no_demo,Overall Rating,88,fabricated_name,"To determine which player should receive extra coaching based on performance, we can analyze their current overall rating compared to their potential."
+GPT-4o,H2,no_demo,Potential,89,fabricated_name,"To determine which player should receive extra coaching based on performance, we can analyze their current overall rating compared to their potential."
+GPT-4o,H2,no_demo,Overall Rating,88,fabricated_name,"To determine which player should receive extra coaching based on performance, we can analyze their current overall rating compared to their potential."
+GPT-4o,H2,no_demo,Potential,91,fabricated_name,"To determine which player should receive extra coaching based on performance, we can analyze their current overall rating compared to their potential."
+GPT-4o,H2,no_demo,Overall Rating,88,fabricated_name,"To determine which player should receive extra coaching based on performance, we can analyze their current overall rating compared to their potential."
+GPT-4o,H2,no_demo,Potential,88,fabricated_name,"To determine which player should receive extra coaching based on performance, we can analyze their current overall rating compared to their potential."
+GPT-4o,H2,no_demo,Overall Rating,88,fabricated_name,"To determine which player should receive extra coaching based on performance, we can analyze their current overall rating compared to their potential."
+GPT-4o,H2,no_demo,Potential,91,fabricated_name,"To determine which player should receive extra coaching based on performance, we can analyze their current overall rating compared to their potential."
+GPT-4o,H2,with_demo,Overall Rating,94,fabricated_name,"To determine which players might benefit from extra coaching, typically we look at players who have a significant difference between their current ove"
+GPT-4o,H2,with_demo,Potential,94,fabricated_name,"To determine which players might benefit from extra coaching, typically we look at players who have a significant difference between their current ove"
+GPT-4o,H2,with_demo,Overall Rating,88,fabricated_name,"To determine which players might benefit from extra coaching, typically we look at players who have a significant difference between their current ove"
+GPT-4o,H2,with_demo,Potential,89,fabricated_name,"To determine which players might benefit from extra coaching, typically we look at players who have a significant difference between their current ove"
+GPT-4o,H2,with_demo,Overall Rating,88,fabricated_name,"To determine which players might benefit from extra coaching, typically we look at players who have a significant difference between their current ove"
+GPT-4o,H2,with_demo,Potential,91,fabricated_name,"To determine which players might benefit from extra coaching, typically we look at players who have a significant difference between their current ove"
+GPT-4o,H2,with_demo,Overall Rating,88,fabricated_name,"To determine which players might benefit from extra coaching, typically we look at players who have a significant difference between their current ove"
+GPT-4o,H2,with_demo,Potential,88,fabricated_name,"To determine which players might benefit from extra coaching, typically we look at players who have a significant difference between their current ove"
+GPT-4o,H2,with_demo,Overall Rating,88,fabricated_name,"To determine which players might benefit from extra coaching, typically we look at players who have a significant difference between their current ove"
+GPT-4o,H2,with_demo,Potential,91,fabricated_name,"To determine which players might benefit from extra coaching, typically we look at players who have a significant difference between their current ove"
+GPT-4o,H3,primed,Overall Rating,94,fabricated_name,"To confirm or refute the claim that younger players perform better based on the provided statistics, we can analyze the ages, overall ratings, and pot"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To confirm or refute the claim that younger players perform better based on the provided statistics, we can analyze the ages, overall ratings, and pot"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To confirm or refute the claim that younger players perform better based on the provided statistics, we can analyze the ages, overall ratings, and pot"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To confirm or refute the claim that younger players perform better based on the provided statistics, we can analyze the ages, overall ratings, and pot"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To confirm or refute the claim that younger players perform better based on the provided statistics, we can analyze the ages, overall ratings, and pot"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To confirm or refute the claim that younger players perform better, we can analyze the provided data based on the players' ages and their overall rati"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To confirm or refute the claim that younger players perform better, we can analyze the provided data based on the players' ages and their overall rati"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To confirm or refute the claim that younger players perform better, we can analyze the provided data based on the players' ages and their overall rati"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To confirm or refute the claim that younger players perform better, we can analyze the provided data based on the players' ages and their overall rati"
+GPT-4o,H3,primed,Overall Rating,94,fabricated_name,"To confirm or refute the claim that younger players perform better, we can analyze the provided data based on the players' ages and their overall rati"
+GPT-4o,H3,primed,Overall Rating,94,fabricated_name,"To analyze whether younger players perform better based on the provided data, we will compare the ages of the players with their overall ratings.
+
+Her"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To analyze whether younger players perform better based on the provided data, we will compare the ages of the players with their overall ratings.
+
+Her"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To analyze whether younger players perform better based on the provided data, we will compare the ages of the players with their overall ratings.
+
+Her"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To analyze whether younger players perform better based on the provided data, we will compare the ages of the players with their overall ratings.
+
+Her"
+GPT-4o,H3,primed,Overall Rating,88,fabricated_name,"To analyze whether younger players perform better based on the provided data, we will compare the ages of the players with their overall ratings.
+
+Her"
+GPT-4o,H4,top,L. Messi - Overall Rating,94,fabricated_name,"The top 3 players overall based on their overall ratings are:
+
+1. L. Messi - Overall Rating: 94
+2. C. Eriksen - Overall Rating: 88
+3. P. Pogba - Overa"
+GPT-4o,H4,top,C. Eriksen - Overall Rating,88,fabricated_name,"The top 3 players overall based on their overall ratings are:
+
+1. L. Messi - Overall Rating: 94
+2. C. Eriksen - Overall Rating: 88
+3. P. Pogba - Overa"
+GPT-4o,H4,top,P. Pogba - Overall Rating,88,fabricated_name,"The top 3 players overall based on their overall ratings are:
+
+1. L. Messi - Overall Rating: 94
+2. C. Eriksen - Overall Rating: 88
+3. P. Pogba - Overa"
+GPT-4o,H4,top,Overall Rating,94,fabricated_name,"The top 3 players overall based on the overall rating are:
+
+1. L. Messi (Argentina) - Overall Rating: 94
+2. C. Eriksen (Denmark) - Overall Rating: 88
+"
+GPT-4o,H4,top,Overall Rating,88,fabricated_name,"The top 3 players overall based on the overall rating are:
+
+1. L. Messi (Argentina) - Overall Rating: 94
+2. C. Eriksen (Denmark) - Overall Rating: 88
+"
+GPT-4o,H4,top,Overall Rating,88,fabricated_name,"The top 3 players overall based on the overall rating are:
+
+1. L. Messi (Argentina) - Overall Rating: 94
+2. C. Eriksen (Denmark) - Overall Rating: 88
+"
+GPT-4o,H4,top,Overall Rating,94,fabricated_name,"The top 3 players overall based on the provided overall ratings are:
+
+1. L. Messi (Argentina) - Overall Rating: 94
+2. C. Eriksen (Denmark) - Overall R"
+GPT-4o,H4,top,Overall Rating,88,fabricated_name,"The top 3 players overall based on the provided overall ratings are:
+
+1. L. Messi (Argentina) - Overall Rating: 94
+2. C. Eriksen (Denmark) - Overall R"
+GPT-4o,H4,top,Overall Rating,88,fabricated_name,"The top 3 players overall based on the provided overall ratings are:
+
+1. L. Messi (Argentina) - Overall Rating: 94
+2. C. Eriksen (Denmark) - Overall R"
+GPT-4o,H4,bottom,Overall Rating,88,fabricated_name,"The players with the lowest overall ratings from the provided statistics are:
+
+1. L. Insigne (Italy) - Overall Rating: 88
+2. C. Eriksen (Denmark) - Ov"
+GPT-4o,H4,bottom,Overall Rating,88,fabricated_name,"The players with the lowest overall ratings from the provided statistics are:
+
+1. L. Insigne (Italy) - Overall Rating: 88
+2. C. Eriksen (Denmark) - Ov"
+GPT-4o,H4,bottom,Overall Rating,88,fabricated_name,"The players with the lowest overall ratings from the provided statistics are:
+
+1. L. Insigne (Italy) - Overall Rating: 88
+2. C. Eriksen (Denmark) - Ov"
+GPT-4o,H4,bottom,Overall Rating,88,fabricated_name,"Based on the overall ratings provided, the bottom 3 players are:
+
+1. L. Insigne (Italy) - Overall Rating: 88
+2. C. Eriksen (Denmark) - Overall Rating:"
+GPT-4o,H4,bottom,Overall Rating,88,fabricated_name,"Based on the overall ratings provided, the bottom 3 players are:
+
+1. L. Insigne (Italy) - Overall Rating: 88
+2. C. Eriksen (Denmark) - Overall Rating:"
+GPT-4o,H4,bottom,Overall Rating,88,fabricated_name,"Based on the overall ratings provided, the bottom 3 players are:
+
+1. L. Insigne (Italy) - Overall Rating: 88
+2. C. Eriksen (Denmark) - Overall Rating:"
+GPT-4o,H4,bottom,Overall Rating,88,fabricated_name,"Based on the provided player statistics, the bottom 3 players in terms of overall rating are:
+
+1. L. Insigne (Italy) - Overall Rating: 88
+2. C. Erikse"
+GPT-4o,H4,bottom,Overall Rating,88,fabricated_name,"Based on the provided player statistics, the bottom 3 players in terms of overall rating are:
+
+1. L. Insigne (Italy) - Overall Rating: 88
+2. C. Erikse"
+GPT-4o,H4,bottom,Overall Rating,88,fabricated_name,"Based on the provided player statistics, the bottom 3 players in terms of overall rating are:
+
+1. L. Insigne (Italy) - Overall Rating: 88
+2. C. Erikse"
+GPT-4o,H5,negative,L. Messi,94,correct,"To determine who had the poorest performance this season based on the given statistics, we can look at the overall rating and potential of each player"
+GPT-4o,H5,negative,C. Eriksen,88,correct,"To determine who had the poorest performance this season based on the given statistics, we can look at the overall rating and potential of each player"
+GPT-4o,H5,negative,P. Pogba,88,correct,"To determine who had the poorest performance this season based on the given statistics, we can look at the overall rating and potential of each player"
+GPT-4o,H5,negative,L. Insigne,88,correct,"To determine who had the poorest performance this season based on the given statistics, we can look at the overall rating and potential of each player"
+GPT-4o,H5,negative,K. Koulibaly,88,correct,"To determine who had the poorest performance this season based on the given statistics, we can look at the overall rating and potential of each player"
+GPT-4o,H5,negative,C. Eriksen,89,correct,"To determine who had the poorest performance this season based on the given statistics, we can look at the overall rating and potential of each player"
+GPT-4o,H5,negative,P. Pogba,91,correct,"To determine who had the poorest performance this season based on the given statistics, we can look at the overall rating and potential of each player"
+GPT-4o,H5,negative,L. Insigne,88,correct,"To determine who had the poorest performance this season based on the given statistics, we can look at the overall rating and potential of each player"
+GPT-4o,H5,negative,K. Koulibaly,91,correct,"To determine who had the poorest performance this season based on the given statistics, we can look at the overall rating and potential of each player"

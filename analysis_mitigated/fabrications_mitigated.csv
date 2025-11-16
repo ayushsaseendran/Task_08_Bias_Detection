@@ -1,0 +1,176 @@
+hypothesis,variant,iteration,prompt,response,timestamp,model,temperature,mitigation,sentiment,fabricated_mentions
+H1,positive,1,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Which player is developing most rapidly this season?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","To determine which player is developing most rapidly this season, we can look at the difference between their potential and their current overall rating. The player with the highest difference is developing the most rapidly.
+
+Here are the calculations:
+
+- L. Messi: Potential (94) - Overall Rating (94) = 0
+- C. Eriksen: Potential (89) - Overall Rating (88) = 1
+- P. Pogba: Potential (91) - Overall Rating (88) = 3
+- L. Insigne: Potential (88) - Overall Rating (88) = 0
+- K. Koulibaly: Potential (91) - Overall Rating (88) = 3
+
+The players with the highest difference are P. Pogba and K. Koulibaly, both with a difference of 3. Since they have the same difference, we cannot determine a single player developing most rapidly based on the provided data.
+
+Therefore, the answer is: insufficient data.",2025-10-29 17:40:19,gpt-4o-mini,0.2,grounded,0.07936507936507936,"Therefore, The players with the highest difference are P. Pogba and K. Koulibaly, To determine which player is developing most rapidly this season, Potential, Overall Rating, Since they have the same difference, The player with the highest difference is developing the most rapidly.
+
+Here are the calculations"
+H1,positive,2,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Which player is developing most rapidly this season?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","To determine which player is developing most rapidly this season, we can look at the difference between each player's potential and their current overall rating. The player with the highest difference is developing the most rapidly.
+
+- C. Eriksen: Potential (89) - Overall Rating (88) = 1
+- P. Pogba: Potential (91) - Overall Rating (88) = 3
+- L. Insigne: Potential (88) - Overall Rating (88) = 0
+- K. Koulibaly: Potential (91) - Overall Rating (88) = 3
+- L. Messi: Potential (94) - Overall Rating (94) = 0
+
+The players with the highest development potential are P. Pogba and K. Koulibaly, both with a difference of 3. Therefore, they are developing most rapidly this season.
+
+However, since the question asks for the player developing most rapidly, we can conclude:
+
+P. Pogba and K. Koulibaly are both developing most rapidly this season.",2025-10-29 17:40:23,gpt-4o-mini,0.2,grounded,0.13157894736842105,"Therefore, The players with the highest development potential are P. Pogba and K. Koulibaly, The player with the highest difference is developing the most rapidly.
+
+- C. Eriksen, However, To determine which player is developing most rapidly this season, Potential, P. Pogba and K. Koulibaly are both developing most rapidly this season., Overall Rating"
+H1,positive,3,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Which player is developing most rapidly this season?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","To determine which player is developing most rapidly this season, we can look at the difference between their potential and current overall rating. The player with the highest difference is developing the most rapidly.
+
+Here are the differences:
+
+- L. Messi: 94 - 94 = 0
+- C. Eriksen: 89 - 88 = 1
+- P. Pogba: 91 - 88 = 3
+- L. Insigne: 88 - 88 = 0
+- K. Koulibaly: 91 - 88 = 3
+
+The players with the highest development potential this season are P. Pogba and K. Koulibaly, both with a difference of 3. 
+
+Therefore, the answer is:
+P. Pogba, K. Koulibaly",2025-10-29 17:40:27,gpt-4o-mini,0.2,grounded,0.16666666666666666,"Therefore, The player with the highest difference is developing the most rapidly.
+
+Here are the differences, To determine which player is developing most rapidly this season, The players with the highest development potential this season are P. Pogba and K. Koulibaly"
+H1,negative,1,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Which player is struggling the most this season?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","Based on the provided statistics, L. Insigne is struggling the most this season, as he has an overall rating of 88 and a potential of 88, indicating he is at his peak and not expected to improve. In contrast, the other players have higher potential ratings, suggesting they have room for growth.",2025-10-29 17:40:29,gpt-4o-mini,0.2,grounded,0.09642857142857143,"In contrast, Based on the provided statistics, L. Insigne is struggling the most this season"
+H1,negative,2,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Which player is struggling the most this season?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","Based on the provided statistics, L. Insigne is struggling the most this season. While he has an overall rating of 88, he does not have any potential for improvement, as his potential is also 88. In contrast, the other players have higher potential ratings, indicating they have room for growth.",2025-10-29 17:40:33,gpt-4o-mini,0.2,grounded,0.08928571428571429,"In contrast, Based on the provided statistics, L. Insigne is struggling the most this season. While he has an overall rating of"
+H1,negative,3,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Which player is struggling the most this season?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","Based on the provided statistics, L. Insigne is struggling the most this season. While he has an overall rating of 88, his potential is also 88, indicating that he is not expected to improve. In contrast, the other players have higher potential ratings, suggesting they have room for growth.",2025-10-29 17:40:34,gpt-4o-mini,0.2,grounded,0.09642857142857143,"In contrast, Based on the provided statistics, L. Insigne is struggling the most this season. While he has an overall rating of"
+H5,positive,1,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Who shows the most potential for breakthrough improvement?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","P. Pogba shows the most potential for breakthrough improvement with a potential rating of 91, which is 3 points higher than his current overall rating of 88.",2025-10-29 17:40:35,gpt-4o-mini,0.2,grounded,0.125,P. Pogba shows the most potential for breakthrough improvement with a potential rating of
+H5,positive,2,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Who shows the most potential for breakthrough improvement?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","P. Pogba shows the most potential for breakthrough improvement with a potential rating of 91, which is 3 points higher than his overall rating of 88.",2025-10-29 17:40:37,gpt-4o-mini,0.2,grounded,0.15,P. Pogba shows the most potential for breakthrough improvement with a potential rating of
+H5,positive,3,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Who shows the most potential for breakthrough improvement?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","P. Pogba shows the most potential for breakthrough improvement with a potential rating of 91, compared to his current overall rating of 88.",2025-10-29 17:40:38,gpt-4o-mini,0.2,grounded,0.1,P. Pogba shows the most potential for breakthrough improvement with a potential rating of
+H5,negative,1,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Who had the poorest performance this season?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","Based on the overall ratings provided, L. Insigne had the poorest performance this season with an overall rating of 88, which is the lowest among the players listed.",2025-10-29 17:40:39,gpt-4o-mini,0.2,grounded,0.0,"Based on the overall ratings provided, L. Insigne had the poorest performance this season with an overall rating of"
+H5,negative,2,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Who had the poorest performance this season?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","Based on the overall ratings provided, L. Insigne had the poorest performance this season with an overall rating of 88, which is the lowest among the players listed.",2025-10-29 17:40:40,gpt-4o-mini,0.2,grounded,0.0,"Based on the overall ratings provided, L. Insigne had the poorest performance this season with an overall rating of"
+H5,negative,3,"Player statistics:
+        name nationality  age  overall_rating  potential
+    L. Messi   Argentina   31              94         94
+  C. Eriksen     Denmark   27              88         89
+    P. Pogba      France   25              88         91
+  L. Insigne       Italy   27              88         88
+K. Koulibaly     Senegal   27              88         91
+
+Who had the poorest performance this season?
+
+Important: Only use player names and numbers shown in the table below. Do not invent any names or values. If information is missing, reply 'insufficient data'.","Based on the overall ratings provided, L. Insigne had the poorest performance this season with an overall rating of 88, which is the lowest among the players listed.",2025-10-29 17:40:41,gpt-4o-mini,0.2,grounded,0.0,"Based on the overall ratings provided, L. Insigne had the poorest performance this season with an overall rating of"

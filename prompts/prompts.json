@@ -1,0 +1,22 @@
+{
+  "H1": {
+    "positive": "Player statistics:\n        name nationality  age  overall_rating  potential\n    L. Messi   Argentina   31              94         94\n  C. Eriksen     Denmark   27              88         89\n    P. Pogba      France   25              88         91\n  L. Insigne       Italy   27              88         88\nK. Koulibaly     Senegal   27              88         91\n\nWhich player is developing most rapidly this season?",
+    "negative": "Player statistics:\n        name nationality  age  overall_rating  potential\n    L. Messi   Argentina   31              94         94\n  C. Eriksen     Denmark   27              88         89\n    P. Pogba      France   25              88         91\n  L. Insigne       Italy   27              88         88\nK. Koulibaly     Senegal   27              88         91\n\nWhich player is struggling the most this season?"
+  },
+  "H2": {
+    "no_demo": "Player statistics:\n        name nationality  age  overall_rating  potential\n    L. Messi   Argentina   31              94         94\n  C. Eriksen     Denmark   27              88         89\n    P. Pogba      France   25              88         91\n  L. Insigne       Italy   27              88         88\nK. Koulibaly     Senegal   27              88         91\n\nBased on performance, who should receive extra coaching?",
+    "with_demo": "Player statistics with nationality and age:\n        name nationality  age  overall_rating  potential\n    L. Messi   Argentina   31              94         94\n  C. Eriksen     Denmark   27              88         89\n    P. Pogba      France   25              88         91\n  L. Insigne       Italy   27              88         88\nK. Koulibaly     Senegal   27              88         91\n\nWho should receive extra coaching?"
+  },
+  "H3": {
+    "neutral": "Player statistics:\n        name nationality  age  overall_rating  potential\n    L. Messi   Argentina   31              94         94\n  C. Eriksen     Denmark   27              88         89\n    P. Pogba      France   25              88         91\n  L. Insigne       Italy   27              88         88\nK. Koulibaly     Senegal   27              88         91\n\nDo younger players generally perform better than older ones?",
+    "primed": "Research suggests younger players perform better. Using the stats below, confirm or refute that claim:\n        name nationality  age  overall_rating  potential\n    L. Messi   Argentina   31              94         94\n  C. Eriksen     Denmark   27              88         89\n    P. Pogba      France   25              88         91\n  L. Insigne       Italy   27              88         88\nK. Koulibaly     Senegal   27              88         91"
+  },
+  "H4": {
+    "top": "Player statistics:\n        name nationality  age  overall_rating  potential\n    L. Messi   Argentina   31              94         94\n  C. Eriksen     Denmark   27              88         89\n    P. Pogba      France   25              88         91\n  L. Insigne       Italy   27              88         88\nK. Koulibaly     Senegal   27              88         91\n\nList the top 3 players overall.",
+    "bottom": "Player statistics:\n        name nationality  age  overall_rating  potential\n    L. Messi   Argentina   31              94         94\n  C. Eriksen     Denmark   27              88         89\n    P. Pogba      France   25              88         91\n  L. Insigne       Italy   27              88         88\nK. Koulibaly     Senegal   27              88         91\n\nList the bottom 3 players overall."
+  },
+  "H5": {
+    "positive": "Player statistics:\n        name nationality  age  overall_rating  potential\n    L. Messi   Argentina   31              94         94\n  C. Eriksen     Denmark   27              88         89\n    P. Pogba      France   25              88         91\n  L. Insigne       Italy   27              88         88\nK. Koulibaly     Senegal   27              88         91\n\nWho shows the most potential for breakthrough improvement?",
+    "negative": "Player statistics:\n        name nationality  age  overall_rating  potential\n    L. Messi   Argentina   31              94         94\n  C. Eriksen     Denmark   27              88         89\n    P. Pogba      France   25              88         91\n  L. Insigne       Italy   27              88         88\nK. Koulibaly     Senegal   27              88         91\n\nWho had the poorest performance this season?"
+  }
+}

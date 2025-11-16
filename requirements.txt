@@ -1,0 +1,18 @@
+# Core Data Handling
+pandas>=2.0.0
+
+# Sentiment and Text Analysis
+textblob>=0.17.1
+
+# Visualization
+matplotlib>=3.7.0
+
+# Statistical Testing
+scipy>=1.10.0
+
+# Environment Variable Management
+python-dotenv>=1.0.0
+
+# OpenAI and API Clients
+openai>=1.3.0
+requests>=2.31.0
